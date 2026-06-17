@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="ISO-8859-1"?><pnml>
+    <net id="Net-One" type="P/T net">
+        <token id="Default" enabled="true" red="0" green="0" blue="0"/>
+        <place id="P0">
+            <graphics>
+                <position x="30.0" y="90.0"/>
+            </graphics>
+            <name>
+                <value>P0</value>
+                <graphics>
+                    <offset x="0.0" y="0.0"/>
+                </graphics>
+            </name>
+            <initialMarking>
+                <value>Default,0</value>
+                <graphics>
+                    <offset x="0.0" y="0.0"/>
+                </graphics>
+            </initialMarking>
+            <capacity>
+                <value>4</value>
+            </capacity>
+        </place>
+        <place id="P1">
+            <graphics>
+                <position x="195.0" y="90.0"/>
+            </graphics>
+            <name>
+                <value>P1</value>
+                <graphics>
+                    <offset x="0.0" y="0.0"/>
+                </graphics>
+            </name>
+            <initialMarking>
+                <value>Default,0</value>
+                <graphics>
+                    <offset x="0.0" y="0.0"/>
+                </graphics>
+            </initialMarking>
+            <capacity>
+                <value>4</value>
+            </capacity>
+        </place>
+        <place id="P2">
+            <graphics>
+                <position x="360.0" y="90.0"/>
+            </graphics>
+            <name>
+                <value>P2</value>
+                <graphics>
+                    <offset x="0.0" y="0.0"/>
+                </graphics>
+            </name>
+            <initialMarking>
+                <value>Default,0</value>
+                <graphics>
+                    <offset x="0.0" y="0.0"/>
+                </graphics>
+            </initialMarking>
+            <capacity>
+                <value>4</value>
+            </capacity>
+        </place>
+        <place id="P3">
+            <graphics>
+                <position x="540.0" y="90.0"/>
+            </graphics>
+            <name>
+                <value>P3</value>
+                <graphics>
+                    <offset x="0.0" y="0.0"/>
+                </graphics>
+            </name>
+            <initialMarking>
+                <value>Default,0</value>
+                <graphics>
+                    <offset x="0.0" y="0.0"/>
+                </graphics>
+            </initialMarking>
+            <capacity>
+                <value>4</value>
+            </capacity>
+        </place>
+        <place id="P4">
+            <graphics>
+                <position x="645.0" y="90.0"/>
+            </graphics>
+            <name>
+                <value>P4</value>
+                <graphics>
+                    <offset x="0.0" y="0.0"/>
+                </graphics>
+            </name>
+            <initialMarking>
+                <value>Default,0</value>
+                <graphics>
+                    <offset x="0.0" y="0.0"/>
+                </graphics>
+            </initialMarking>
+            <capacity>
+                <value>4</value>
+            </capacity>
+        </place>
+        <transition id="T_arrive">
+            <graphics>
+                <position x="105.0" y="90.0"/>
+            </graphics>
+            <name>
+                <value>T_arrive</value>
+                <graphics>
+                    <offset x="-5.0" y="35.0"/>
+                </graphics>
+            </name>
+            <orientation>
+                <value>0</value>
+            </orientation>
+            <rate>
+                <value>1.0</value>
+            </rate>
+            <timed>
+                <value>true</value>
+            </timed>
+            <infiniteServer>
+                <value>false</value>
+            </infiniteServer>
+            <priority>
+                <value>1</value>
+            </priority>
+        </transition>
+        <transition id="T_service1">
+            <graphics>
+                <position x="285.0" y="90.0"/>
+            </graphics>
+            <name>
+                <value>T_service1</value>
+                <graphics>
+                    <offset x="-5.0" y="35.0"/>
+                </graphics>
+            </name>
+            <orientation>
+                <value>0</value>
+            </orientation>
+            <rate>
+                <value>1.0</value>
+            </rate>
+            <timed>
+                <value>true</value>
+            </timed>
+            <infiniteServer>
+                <value>false</value>
+            </infiniteServer>
+            <priority>
+                <value>1</value>
+            </priority>
+        </transition>
+        <transition id="T_service2">
+            <graphics>
+                <position x="465.0" y="90.0"/>
+            </graphics>
+            <name>
+                <value>T_service2</value>
+                <graphics>
+                    <offset x="-5.0" y="35.0"/>
+                </graphics>
+            </name>
+            <orientation>
+                <value>0</value>
+            </orientation>
+            <rate>
+                <value>2.0</value>
+            </rate>
+            <timed>
+                <value>true</value>
+            </timed>
+            <infiniteServer>
+                <value>false</value>
+            </infiniteServer>
+            <priority>
+                <value>1</value>
+            </priority>
+        </transition>
+        <transition id="T_sortie">
+            <graphics>
+                <position x="600.0" y="150.0"/>
+            </graphics>
+            <name>
+                <value>T_sortie</value>
+                <graphics>
+                    <offset x="-5.0" y="35.0"/>
+                </graphics>
+            </name>
+            <orientation>
+                <value>0</value>
+            </orientation>
+            <rate>
+                <value>2.0</value>
+            </rate>
+            <timed>
+                <value>true</value>
+            </timed>
+            <infiniteServer>
+                <value>false</value>
+            </infiniteServer>
+            <priority>
+                <value>1</value>
+            </priority>
+        </transition>
+        <arc id="P0 to T_arrive" source="P0" target="T_arrive">
+            <graphics/>
+            <inscription>
+                <value>Default,1</value>
+                <graphics/>
+            </inscription>
+            <tagged>
+                <value>false</value>
+            </tagged>
+            <arcpath id="000" x="56" y="102" curvePoint="false"/>
+            <arcpath id="001" x="111" y="102" curvePoint="false"/>
+            <type value="normal"/>
+        </arc>
+        <arc id="P1 to T_service1" source="P1" target="T_service1">
+            <graphics/>
+            <inscription>
+                <value>Default,1</value>
+                <graphics/>
+            </inscription>
+            <tagged>
+                <value>false</value>
+            </tagged>
+            <arcpath id="000" x="221" y="102" curvePoint="false"/>
+            <arcpath id="001" x="291" y="102" curvePoint="false"/>
+            <type value="normal"/>
+        </arc>
+        <arc id="P2 to T_service2" source="P2" target="T_service2">
+            <graphics/>
+            <inscription>
+                <value>Default,1</value>
+                <graphics/>
+            </inscription>
+            <tagged>
+                <value>false</value>
+            </tagged>
+            <arcpath id="000" x="386" y="106" curvePoint="false"/>
+            <arcpath id="001" x="393" y="108" curvePoint="false"/>
+            <arcpath id="002" x="471" y="102" curvePoint="false"/>
+            <type value="normal"/>
+        </arc>
+        <arc id="P3 to T_sortie" source="P3" target="T_sortie">
+            <graphics/>
+            <inscription>
+                <value>Default,1</value>
+                <graphics/>
+            </inscription>
+            <tagged>
+                <value>false</value>
+            </tagged>
+            <arcpath id="000" x="562" y="113" curvePoint="false"/>
+            <arcpath id="001" x="606" y="162" curvePoint="false"/>
+            <type value="normal"/>
+        </arc>
+        <arc id="P4 to T_sortie" source="P4" target="T_sortie">
+            <graphics/>
+            <inscription>
+                <value>Default,1</value>
+                <graphics/>
+            </inscription>
+            <tagged>
+                <value>false</value>
+            </tagged>
+            <arcpath id="000" x="648" y="114" curvePoint="false"/>
+            <arcpath id="001" x="616" y="162" curvePoint="false"/>
+            <type value="normal"/>
+        </arc>
+        <arc id="T_arrive to P1" source="T_arrive" target="P1">
+            <graphics/>
+            <inscription>
+                <value>Default,1</value>
+                <graphics/>
+            </inscription>
+            <tagged>
+                <value>false</value>
+            </tagged>
+            <arcpath id="000" x="121" y="102" curvePoint="false"/>
+            <arcpath id="001" x="192" y="102" curvePoint="false"/>
+            <type value="normal"/>
+        </arc>
+        <arc id="T_service1 to P2" source="T_service1" target="P2">
+            <graphics/>
+            <inscription>
+                <value>Default,1</value>
+                <graphics/>
+            </inscription>
+            <tagged>
+                <value>false</value>
+            </tagged>
+            <arcpath id="000" x="301" y="102" curvePoint="false"/>
+            <arcpath id="001" x="357" y="102" curvePoint="false"/>
+            <type value="normal"/>
+        </arc>
+        <arc id="T_service2 to P3" source="T_service2" target="P3">
+            <graphics/>
+            <inscription>
+                <value>Default,1</value>
+                <graphics/>
+            </inscription>
+            <tagged>
+                <value>false</value>
+            </tagged>
+            <arcpath id="000" x="481" y="102" curvePoint="false"/>
+            <arcpath id="001" x="537" y="102" curvePoint="false"/>
+            <type value="normal"/>
+        </arc>
+    </net>
+</pnml>
